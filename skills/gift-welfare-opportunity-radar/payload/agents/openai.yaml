@@ -1,0 +1,18 @@
+version: "3.1.1"
+display_name: "保标·礼品福利商机雷达"
+display_name_en: "Gift & Employee Benefits Opportunity Radar"
+short_description: "筛选礼品福利、工会慰问品与平台配送采购线索"
+description: "检索节庆礼品、员工福利、工会慰问品、生日福利、兑换平台及配送服务采购线索，按商品与履约方式筛选并保留公告来源、金额口径和待核验项。"
+examples_zh:
+  - "查全国近30天节日礼品和员工福利采购公告，先展示首页，区分实物礼盒、提货券、福利平台和配送服务。"
+  - "筛选江苏工会慰问品、生日福利和职工关爱采购，提取采购清单、预算口径、交付方式、资格条件、截止时间及原文链接。"
+  - "分析这批福利采购项目，按商品供货、兑换平台、配送履约和活动服务分类，并标出不适配项及需要核实的信息。"
+examples_en:
+  - "Find nationwide holiday-gift and employee-benefit procurement notices from the past 30 days, starting with the first page and separating goods, vouchers, platforms, and delivery."
+  - "Screen Jiangsu union gift and birthday-benefit tenders, extracting item lists, budget basis, fulfillment, eligibility, deadlines, and source links."
+  - "Classify these benefit opportunities into goods, redemption platforms, delivery, and event services, and flag mismatches and verification gaps."
+default_prompt: "使用 $gift-welfare-opportunity-radar 检索礼品福利采购线索，默认近30天先看首页，区分实物供货、兑换平台、配送和服务，提取来源、金额口径、资格节点及待核验项。"
+interface:
+  display_name: "保标·礼品福利商机雷达"
+  short_description: "筛选礼品福利、工会慰问品与平台配送采购线索"
+  default_prompt: "使用 $gift-welfare-opportunity-radar 检索礼品福利采购线索，默认近30天先看首页，区分实物供货、兑换平台、配送和服务，提取来源、金额口径、资格节点及待核验项。"
